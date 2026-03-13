@@ -1,0 +1,4 @@
+Difficulté : Difficile | Victoire ! | Vies utilisées : 3/6 | Temps : 42s
+Difficulté : Difficile | Défaite ! | Vies utilisées : 6/6 | Temps : 63s
+Difficulté : Difficile | Défaite ! | Vies utilisées : 3/6 | Temps : 60s
+Difficulté : Moyenne | Défaite ! | Vies utilisées : 6/6 | Temps : 97s sur 60s
